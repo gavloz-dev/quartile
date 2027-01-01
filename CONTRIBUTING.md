@@ -32,7 +32,7 @@ of two cores, and `finish`. `example` and `gives` are its test, too.
 Functions: `clamp`, `sign`, `is_digit`, `title`,
 `pad_left`.
 
-Aggregates: `variance`, `product`, `mode`, `quantile`, `range`, `skewness`.
+Aggregates: `product`, `mode`, `quantile`, `range`, `skewness`.
 
 Other small things:
 
